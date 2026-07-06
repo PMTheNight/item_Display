@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Item Display</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f4f4f4;
+        color: #111;
+      }
+
+      .main-container {
+        max-width: 780px;
+        margin: 40px auto;
+        padding: 40px 48px 52px;
+        background: #fff;
+      }
+
+      h2 {
+        margin: 0 0 28px;
+        font-size: 34px;
+      }
+
+      .select {
+        width: 280px;
+        height: 44px;
+        padding: 4px 12px;
+        font-size: 22px;
+        border: 2px solid #999;
+        border-radius: 8px;
+        background: #fff;
+      }
+
+      hr {
+        margin: 14px 0 16px;
+        border: 0;
+        border-top: 2px solid #c9c9c9;
+      }
+
+      .prop-row {
+        display: grid;
+        grid-template-columns: 310px 1fr;
+        align-items: center;
+        min-height: 42px;
+        font-size: 26px;
+      }
+
+      .prop-name {
+        font-weight: 700;
+      }
+
+      @media (max-width: 640px) {
+        .main-container {
+          margin: 0;
+          padding: 28px 24px 40px;
+        }
+
+        .select {
+          width: 100%;
+          max-width: 280px;
+        }
+
+        .prop-row {
+          grid-template-columns: 170px 1fr;
+          font-size: 22px;
+        }
+      }
+    </style>
+    <script src="public/js/item-list.js" defer></script>
+  </head>
+  <body>
+    <div class="main-container">
+      <div>
+        <h2>Item Display</h2>
+      </div>
+      <div>
+        <select name="item-list" id="item-list" class="select"></select>
+      </div>
+      <hr />
+      <div class="prop-row">
+        <div class="prop-name">ID</div>
+        <div id="item-id"></div>
+      </div>
+      <div class="prop-row">
+        <div class="prop-name">Name</div>
+        <div id="item-name"></div>
+      </div>
+      <div class="prop-row">
+        <div class="prop-name">Category</div>
+        <div id="item-category"></div>
+      </div>
+      <div class="prop-row">
+        <div class="prop-name">Inventory Amt.</div>
+        <div id="item-inventory"></div>
+      </div>
+      <div class="prop-row">
+        <div class="prop-name">List price</div>
+        <div id="item-price"></div>
+      </div>
+    </div>
+  </body>
+</html>
